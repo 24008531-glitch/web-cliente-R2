@@ -1,0 +1,105 @@
+body {
+  background: #333;
+  padding: 20px;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.title {
+  font-size: 2.5em;
+  color: #687427;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: 700;
+}
+
+.description {
+  font-size: 1.1em;
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 30px;
+  text-wrap: pretty;
+}
+
+.highlight {
+  font-weight: 700;
+  color: #687427;
+  font-size: 1.1em;
+}
+
+.reasons-title {
+  font-size: 1.8em;
+  color: #687427;
+  margin-bottom: 20px;
+  margin-top: 30px;
+  font-weight: 600;
+}
+
+.reasons {
+  margin-left: 30px;
+  margin-bottom: 30px;
+}
+
+.reasons li {
+  margin-bottom: 15px;
+  font-size: 1.05em;
+  color: #444;
+  line-height: 1.7;
+  padding: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 30px 0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+thead {
+  background: #687427;
+  color: white;
+}
+
+th {
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 1.1em;
+}
+
+tbody tr {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+td {
+  padding: 15px;
+  color: #444;
+}
+
+td:first-child {
+  font-weight: 600;
+  color: #687427;
+  width: 80px;
+}
+
+#programmer-image {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  border-radius: 15px;
+  display: block;
+  margin: 0 auto;
+}
+
+div {
+  margin-bottom: 20px;
+}
